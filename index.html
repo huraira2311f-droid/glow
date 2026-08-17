@@ -1,0 +1,528 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Glow — Beauty & Cosmetics</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- Loader -->
+    <div class="loader" id="loader">
+        <div class="loader-logo">Glow<span>.</span></div>
+        <div class="loader-line"></div>
+    </div>
+
+    <!-- Toast -->
+    <div class="toast" id="toast">
+        Added to cart 🛍️
+    </div>
+
+    <!-- Header -->
+    <header class="header">
+        <a href="#" class="logo">Glow<span>.</span></a>
+
+        <nav class="nav" id="nav">
+            <a href="#home">Home</a>
+            <a href="#shop">Shop</a>
+            <a href="#about">About</a>
+            <a href="#reviews">Reviews</a>
+            <a href="#contact">Contact</a>
+        </nav>
+
+        <div class="header-actions">
+            <button class="icon-btn" id="searchBtn" aria-label="Search">
+                🔍
+            </button>
+
+            <button class="icon-btn" id="cartBtn" aria-label="Cart">
+                🛍️
+                <span class="cart-count" id="cartCount">0</span>
+            </button>
+
+            <button class="menu-btn" id="menuBtn">☰</button>
+        </div>
+    </header>
+
+    <!-- Search -->
+    <div class="search-box" id="searchBox">
+        <input
+            type="text"
+            id="searchInput"
+            placeholder="Search cosmetics..."
+        >
+        <button id="closeSearch">✕</button>
+    </div>
+
+    <!-- Hero -->
+    <main>
+
+        <section class="hero" id="home">
+
+            <div class="hero-content reveal">
+
+                <p class="eyebrow">BEAUTY THAT FEELS LIKE YOU</p>
+
+                <h1>
+                    Your beauty.
+                    <br>
+                    Your <span>Glow.</span>
+                </h1>
+
+                <p class="hero-text">
+                    Discover luxurious beauty essentials designed
+                    to make your natural glow shine brighter.
+                </p>
+
+                <div class="hero-buttons">
+                    <a href="#shop" class="btn primary-btn">
+                        Shop Collection
+                    </a>
+
+                    <a href="#about" class="btn secondary-btn">
+                        Discover Glow
+                    </a>
+                </div>
+
+                <div class="hero-stats">
+                    <div>
+                        <strong>50K+</strong>
+                        <small>Happy Customers</small>
+                    </div>
+
+                    <div>
+                        <strong>100%</strong>
+                        <small>Beauty Inspired</small>
+                    </div>
+
+                    <div>
+                        <strong>4.9</strong>
+                        <small>Customer Rating</small>
+                    </div>
+                </div>
+
+            </div>
+
+            <div class="hero-visual">
+
+                <div class="hero-circle"></div>
+
+                <div class="floating-card card-one">
+                    ✨
+                </div>
+
+                <div class="floating-card card-two">
+                    ♡
+                </div>
+
+                <div class="product-bottle">
+
+                    <div class="bottle-cap"></div>
+
+                    <div class="bottle">
+                        <div class="bottle-label">
+                            <small>GLOW</small>
+                            <strong>Serum</strong>
+                            <span>Radiance</span>
+                        </div>
+                    </div>
+
+                </div>
+
+            </div>
+
+        </section>
+
+        <!-- Categories -->
+        <section class="categories">
+
+            <div class="section-heading reveal">
+                <p class="eyebrow">EXPLORE</p>
+                <h2>Find your beauty ritual</h2>
+            </div>
+
+            <div class="category-grid">
+
+                <button class="category-card reveal" data-category="Makeup">
+                    <span class="category-icon">💄</span>
+                    <h3>Makeup</h3>
+                    <p>Express yourself</p>
+                </button>
+
+                <button class="category-card reveal" data-category="Skincare">
+                    <span class="category-icon">✨</span>
+                    <h3>Skincare</h3>
+                    <p>Love your skin</p>
+                </button>
+
+                <button class="category-card reveal" data-category="Haircare">
+                    <span class="category-icon">🌸</span>
+                    <h3>Haircare</h3>
+                    <p>Healthy & beautiful</p>
+                </button>
+
+                <button class="category-card reveal" data-category="Fragrance">
+                    <span class="category-icon">🌷</span>
+                    <h3>Fragrance</h3>
+                    <p>Leave an impression</p>
+                </button>
+
+            </div>
+
+        </section>
+
+        <!-- Shop -->
+        <section class="shop" id="shop">
+
+            <div class="shop-heading reveal">
+
+                <div>
+                    <p class="eyebrow">OUR COLLECTION</p>
+                    <h2>Best sellers</h2>
+                </div>
+
+                <div class="filters">
+
+                    <button class="filter active" data-filter="All">
+                        All
+                    </button>
+
+                    <button class="filter" data-filter="Skincare">
+                        Skincare
+                    </button>
+
+                    <button class="filter" data-filter="Makeup">
+                        Makeup
+                    </button>
+
+                    <button class="filter" data-filter="Haircare">
+                        Haircare
+                    </button>
+
+                    <button class="filter" data-filter="Fragrance">
+                        Fragrance
+                    </button>
+
+                </div>
+
+            </div>
+
+            <div class="product-grid" id="productGrid"></div>
+
+        </section>
+
+        <!-- Promo -->
+        <section class="promo reveal">
+
+            <div>
+                <p class="eyebrow">LIMITED OFFER</p>
+
+                <h2>
+                    Your glow deserves
+                    <br>
+                    a little extra.
+                </h2>
+
+                <p>
+                    Get 20% off your first Glow order.
+                </p>
+
+                <a href="#shop" class="btn primary-btn">
+                    Shop Now
+                </a>
+            </div>
+
+            <div class="promo-decoration">
+                <div class="promo-circle">
+                    GLOW
+                </div>
+            </div>
+
+        </section>
+
+        <!-- About -->
+        <section class="about" id="about">
+
+            <div class="about-image reveal">
+                <div class="about-art">
+                    <span>G</span>
+                </div>
+            </div>
+
+            <div class="about-content reveal">
+
+                <p class="eyebrow">OUR STORY</p>
+
+                <h2>
+                    Beauty should feel
+                    <span>effortless.</span>
+                </h2>
+
+                <p>
+                    Glow was created for people who believe beauty
+                    isn't about changing who you are. It's about
+                    celebrating what makes you unique.
+                </p>
+
+                <p>
+                    Our collection combines modern beauty rituals
+                    with carefully selected ingredients and timeless
+                    design.
+                </p>
+
+                <a href="#shop" class="text-link">
+                    Explore our collection →
+                </a>
+
+            </div>
+
+        </section>
+
+        <!-- Reviews -->
+        <section class="reviews" id="reviews">
+
+            <div class="section-heading reveal">
+
+                <p class="eyebrow">LOVE NOTES</p>
+
+                <h2>
+                    Loved by our community
+                </h2>
+
+            </div>
+
+            <div class="review-grid">
+
+                <article class="review-card reveal">
+                    <div class="stars">★★★★★</div>
+
+                    <p>
+                        “The Glow serum has completely changed
+                        my skincare routine. My skin looks brighter
+                        and feels amazing.”
+                    </p>
+
+                    <strong>Sarah M.</strong>
+                    <small>Verified Customer</small>
+                </article>
+
+                <article class="review-card reveal">
+                    <div class="stars">★★★★★</div>
+
+                    <p>
+                        “Beautiful packaging, amazing products,
+                        and the quality is incredible. Glow is now
+                        my favorite beauty brand.”
+                    </p>
+
+                    <strong>Ayesha K.</strong>
+                    <small>Verified Customer</small>
+                </article>
+
+                <article class="review-card reveal">
+                    <div class="stars">★★★★★</div>
+
+                    <p>
+                        “Everything feels so premium. I ordered
+                        one product and ended up coming back for
+                        three more!”
+                    </p>
+
+                    <strong>Maya R.</strong>
+                    <small>Verified Customer</small>
+                </article>
+
+            </div>
+
+        </section>
+
+        <!-- Newsletter -->
+        <section class="newsletter reveal">
+
+            <p class="eyebrow">STAY IN THE GLOW</p>
+
+            <h2>
+                Beauty tips, new drops
+                <br>
+                & exclusive offers.
+            </h2>
+
+            <form id="newsletterForm">
+
+                <input
+                    type="email"
+                    placeholder="Your email address"
+                    required
+                >
+
+                <button type="submit">
+                    Join Us
+                </button>
+
+            </form>
+
+        </section>
+
+    </main>
+
+    <!-- Footer -->
+    <footer id="contact">
+
+        <div class="footer-main">
+
+            <div class="footer-brand">
+
+                <a href="#" class="logo">
+                    Glow<span>.</span>
+                </a>
+
+                <p>
+                    Beauty that celebrates
+                    your natural glow.
+                </p>
+
+            </div>
+
+            <div class="footer-column">
+
+                <h4>Shop</h4>
+
+                <a href="#shop">Skincare</a>
+                <a href="#shop">Makeup</a>
+                <a href="#shop">Haircare</a>
+                <a href="#shop">Fragrance</a>
+
+            </div>
+
+            <div class="footer-column">
+
+                <h4>Help</h4>
+
+                <a href="#">Shipping</a>
+                <a href="#">Returns</a>
+                <a href="#">FAQ</a>
+                <a href="#">Contact</a>
+
+            </div>
+
+            <div class="footer-column">
+
+                <h4>Follow</h4>
+
+                <a href="#">Instagram</a>
+                <a href="#">TikTok</a>
+                <a href="#">Facebook</a>
+                <a href="#">Pinterest</a>
+
+            </div>
+
+        </div>
+
+        <div class="footer-bottom">
+            <p>© 2026 Glow. All rights reserved.</p>
+
+            <p>
+                Made with ✨ for beauty lovers.
+            </p>
+        </div>
+
+    </footer>
+
+    <!-- Cart -->
+    <div class="overlay" id="overlay"></div>
+
+    <aside class="cart-panel" id="cartPanel">
+
+        <div class="cart-header">
+
+            <div>
+                <p class="eyebrow">YOUR BAG</p>
+                <h2>Shopping Cart</h2>
+            </div>
+
+            <button id="closeCart">✕</button>
+
+        </div>
+
+        <div class="cart-items" id="cartItems">
+
+            <div class="empty-cart">
+                <div>🛍️</div>
+                <h3>Your bag is empty</h3>
+                <p>Add something beautiful.</p>
+            </div>
+
+        </div>
+
+        <div class="cart-footer">
+
+            <div class="cart-total">
+                <span>Total</span>
+                <strong id="cartTotal">$0.00</strong>
+            </div>
+
+            <button class="checkout-btn" id="checkoutBtn">
+                Checkout
+            </button>
+
+        </div>
+
+    </aside>
+
+    <!-- Product Modal -->
+    <div class="modal" id="productModal">
+
+        <div class="modal-content">
+
+            <button class="modal-close" id="modalClose">
+                ✕
+            </button>
+
+            <div class="modal-product-image" id="modalImage">
+                ✨
+            </div>
+
+            <div class="modal-info">
+
+                <p class="eyebrow" id="modalCategory">
+                    SKINCARE
+                </p>
+
+                <h2 id="modalName">
+                    Glow Serum
+                </h2>
+
+                <div class="modal-rating">
+                    ★★★★★
+                </div>
+
+                <p id="modalDescription">
+                    A beautiful skincare essential.
+                </p>
+
+                <strong class="modal-price" id="modalPrice">
+                    $32.00
+                </strong>
+
+                <button class="btn primary-btn" id="modalAdd">
+                    Add to Cart
+                </button>
+
+            </div>
+
+        </div>
+
+    </div>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
